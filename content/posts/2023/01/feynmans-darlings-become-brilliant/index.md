@@ -28,7 +28,7 @@ In the race to the moon, the U.S. and the Soviets discovered that their ballpoin
 
 [^20221219pen]: Unfortunately, the anecdote is not accurate. <https://www.thespacereview.com/article/613/1>
 
-Feynman didn't just have a method of understanding, the now so-called [Feynman Technique](https://zettelkasten.de/posts/how-to-engage-both-sides-of-the-brain/#feynman-technique). He had a clever system for increasing the probability of having brilliant ideas: The 12 favorite problems. Nassim Taleb would love this technique: It uses antifragility as a mechanism.
+Feynman didn't just have a method of understanding, the now so-called [Feynman Technique](https://zettelkasten.de/posts/upgrade-atomic-to-holistic-thinking/#feynman-technique). He had a clever system for increasing the probability of having brilliant ideas: The 12 favorite problems. Nassim Taleb would love this technique: It uses antifragility as a mechanism.
 
 ## What is the method of the 12 favorite problems?
 
