@@ -238,6 +238,16 @@ code {
   font-family: $font-mono;
   font-size: 94%; // about the same x-height of normal font
 }
+:not(pre) > code { overflow-wrap: anywhere; }
+td > code, th > code { overflow-wrap: normal; }
+
+@media only screen and (max-width: $medium-breakpoint - 1) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 pre {
   overflow: auto;
   background: white;
