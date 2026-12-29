@@ -4,7 +4,7 @@ created_at: 2019-06-08 22:12:29 +0200
 kind: article
 author: christian
 tags: [ announcement, thearchiveapp ]
-image: 20190608221335_nav-bar.jpg
+rel_image: 20190608221335_nav-bar.jpg
 ---
 
 We're proud to announce the latest big update to [The Archive][ta]! It adds browser-like navigation, so you can get back to the results of an old search quickly.

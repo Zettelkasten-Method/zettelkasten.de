@@ -4,7 +4,7 @@ created_at: 2021-07-09 19:30:54 +0100
 kind: article
 author: christian
 tags: [ image ]
-image: https://forum.zettelkasten.de/uploads/editor/gn/f44j7a3d3nk3.png
+rel_image: f44j7a3d3nk3.png
 discussion_id: 1895
 ---
 Stephan Bogner ([@st_phan](https://forum.zettelkasten.de/profile/st_phan) in the forums) shared a neat and free web tool with the community the other day, a [**link preview generator**](https://web.archive.org/web/20210708163519/https://link-previews.stephanbogner.de/).

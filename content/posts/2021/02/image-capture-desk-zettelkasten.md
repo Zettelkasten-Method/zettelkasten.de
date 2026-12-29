@@ -4,7 +4,7 @@ created_at: 2021-02-15 10:20:39 +0100
 kind: article
 author: christian
 tags: [ thearchiveapp, image ]
-image: 2021-02-13-desk-integration.jpeg
+rel_image: 2021-02-13-desk-integration.jpeg
 description: "See how to use a webcam and image preview to connect the real world with your notes"
 ---
 <%= insert_youtube("Wp7oHW-s7sA") %>
