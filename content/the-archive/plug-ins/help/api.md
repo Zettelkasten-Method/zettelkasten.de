@@ -74,7 +74,7 @@ const filename = app.prompt({
 });
 ```
 
-![Screenshot of the dialog](./app.prompt-example.png)
+![Screenshot of the dialog](../app.prompt-example.png)
 
 The prompt's buttons are labeled "Submit" to confirm the input and send the result to your plug-ins JavaScript, and "Cancel" to dismiss the dialog and return `undefined` to JavaScript.
 
