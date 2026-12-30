@@ -1,5 +1,5 @@
 [tools] 
-ruby = "4"
+ruby = "4.0"
 dart = "3"
 node = "25"
 
