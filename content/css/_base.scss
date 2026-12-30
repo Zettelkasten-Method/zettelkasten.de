@@ -257,9 +257,11 @@ code {
 :not(pre) > code { overflow-wrap: anywhere; }
 td > code, th > code { overflow-wrap: normal; }
 
-@media only screen and (max-width: $medium-breakpoint - 1) {
+@media only screen and (max-width: $large-breakpoint - 1) {
   table {
     display: block;
+    width: fit-content;
+    max-width: 100%;
     overflow-x: auto;
   }
 }
