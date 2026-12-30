@@ -10,6 +10,20 @@ body {
   font-family: $font-base;
   margin: 0;
   background: $color-background;
+  overflow-wrap: break-word;
+}
+
+@media only screen and (max-width: $medium-breakpoint - 1) {
+  h1, h2, h3 {
+    hyphens: auto;
+    hyphenate-limit-chars: 14 5 5;
+  }
+}
+
+iframe { max-width: 100%; }
+iframe[src*="youtube"], iframe[src*="vimeo"] {
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 audio:not([controls]) {
@@ -224,6 +238,8 @@ figure {
   em, i {
     font-style: normal;
   }
+
+  figure { margin-inline: 0; }
 
   a, a:hover {
     color: currentColor;
