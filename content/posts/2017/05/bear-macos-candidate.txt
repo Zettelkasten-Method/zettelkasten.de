@@ -20,5 +20,5 @@ There also is [a Bear subreddit](https://www.reddit.com/r/bearapp/search?q=files
 
 Since I'm too busy with programming at the moment, I won't go any deeper here. There's plenty of features to discover and discuss (like image attachments!), so don't take this shallow look for the whole experience.
 
-**You're welcome to complete this exploration!** Contributions are very welcome if you want to give it a spin yourself and write a thorough review. Find the review guidelines under [our tools section.](/tools/#participate-contribute) Looking forward to what you folks find.
+**You're welcome to complete this exploration!** Contributions are very welcome if you want to give it a spin yourself and write a thorough review. Find the review guidelines under [our review baseline.](/posts/baseline-zettelkasten-software-reviews/) Looking forward to what you folks find.
 

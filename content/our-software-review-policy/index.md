@@ -17,6 +17,6 @@ This personal policy of ours does by no means exclude you, dear reader, from pub
 
 Take [René's Sublime Text 3 plug-in](//zettelkasten.de/posts/2017/11/sublime-text-plugin/), for example, which is an amazing feat! As reviews, there'd be Marko's [DEVONthink review](//zettelkasten.de/posts/2014/12/devonthink-zettelkasten-review/), or [Nick's Trello review](//zettelkasten.de/posts/2017/01/trello-zettelkasten-implementation/), or [DutchPete's OneNote review](//zettelkasten.de/posts/2015/12/one-note-review/).
 
-Are you interested in reviewing an app for this blog? Check out our [baseline for Zettelkasten reviews](/posts/baseline-zettelkasten-software-reviews/) if you want an inspiration, and look at our [tools page](/tools/) for links to interesting apps and reviews around the net. Then write us!
+Are you interested in reviewing an app for this blog? Check out our [baseline for Zettelkasten reviews](/posts/baseline-zettelkasten-software-reviews/) if you want an inspiration, and look at our [tools overview](/overview/#tools) for links to interesting apps and reviews around the net. Then write us!
 
 (Last updated: 2018-03-19)
