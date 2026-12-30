@@ -9,7 +9,7 @@ preview: fulltext
 
 Paul J. Miller wrote [an extensive review of ConnectedText][ctr] you might want to have a look at if you're running Windows and are still looking for a note-taking application which does more than store notes.
 
-We've added Paul's review to our ConnectedText ["tools" entry](/tools/) where you find other resources to get you started.
+We've added Paul's review to our ConnectedText "tools" entry where you find other resources to get you started.
 
 [ConnectedText][ct] is hard for me to describe because it can do so many things, provided you set up some templates to get you there. I leave it as a research task to you, the reader, to find out what the app may do for you.
 

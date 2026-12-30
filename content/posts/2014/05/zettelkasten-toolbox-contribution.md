@@ -20,7 +20,7 @@ Enough handwaving already. Here's my offer in detail.
 
 ## Write Reviews to Assemble a Tool Collection
 
-First, I collect app reviews on the [Zettelkasten.de tools section][tools].
+First, I collect app reviews on the Zettelkasten.de tools section.
 
 I believe personal usage reports add a lot of value when people look for tools to solve a problem.  That's why I will go beyond my [rather formal review criteria][baseline] and add how-to's to the list. Yours are very welcome, too!
 
@@ -53,6 +53,5 @@ This is totally a work-in-progress.  I'd love to hear your opinion.
 Photo Credit: <a href="https://web.archive.org/web/20220628153343/http://www.flickr.com/photos/10976418@N04/1235777767/">Amy Loves Yah</a> via <a href="https://web.archive.org/web/20120919020643/https://compfight.com/">Compfight</a> <a href="https://creativecommons.org/licenses/by/2.0/">cc</a>
 </small>
 
-[tools]: http://www.zettelkasten.de/tools/
 [baseline]: /posts/baseline-zettelkasten-software-reviews/
 [aggregator]: http://en.wikipedia.org/wiki/News_aggregator
